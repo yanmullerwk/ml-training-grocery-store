@@ -1,1 +1,87 @@
+
+# ==============================
+# PYTHON
+# ==============================
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# ==============================
+# VIRTUAL ENVIRONMENTS
+# ==============================
 .venv/
+venv/
+env/
+ENV/
+
+# ==============================
+# ENVIRONMENT VARIABLES
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# DATASETS
+# ==============================
+datasets/
+dataset/
+data/
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+
+
+# ==============================
+# AI MODELS
+# ==============================
+models/
+weights/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.h5
+*.pb
+*.safetensors
+*.bin
+
+# ==============================
+# YOLO TRAINING OUTPUTS
+# ==============================
+runs/
+runs/detect/
+runs/segment/
+runs/classify/
+runs/pose/
+runs/obb/
+
+# ==============================
+# JUPYTER
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# IDEs
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+
+# ==============================
+# LOGS AND TEMPORARY FILES
+# ==============================
+*.log
+*.tmp
+*.temp
+temp/
+tmp/
